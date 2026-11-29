@@ -17,6 +17,18 @@ final class Payloads {
                 + "\"description\":\"" + description + "\"}";
     }
 
+    static String project(String title, boolean completed, boolean active, String description) {
+        return "{\"title\":\"" + title + "\","
+                + "\"completed\":" + completed + ","
+                + "\"active\":" + active + ","
+                + "\"description\":\"" + description + "\"}";
+    }
+
+    static String category(String title, String description) {
+        return "{\"title\":\"" + title + "\","
+                + "\"description\":\"" + description + "\"}";
+    }
+
     static String todoXml(String title, boolean doneStatus) {
         return "<todo><title>" + title + "</title><doneStatus>" + doneStatus + "</doneStatus></todo>";
     }
